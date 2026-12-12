@@ -17,7 +17,16 @@
       "model": "logix-mini",
       "commit_message": "clarify priority rules and examples to improve priority accuracy",
       "created_at": "2026-12-12T10:35:43+00:00",
-      "langfuse_version": null
+      "langfuse_version": 3
+    },
+    {
+      "version": 3,
+      "digest": "sha256:9848188386254bea",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Giảm chi phí output token theo yêu cầu tài chính",
+      "created_at": "2026-12-12T16:13:58+00:00",
+      "langfuse_version": 2
     }
   ],
   "labels": {
@@ -37,6 +46,20 @@
       "to": 2,
       "at": "2026-12-12T10:36:31+00:00",
       "reason": "eval gate PASS"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T16:21:06+00:00",
+      "reason": "override emergency-promotion-v1: CP5 incident simulation: promote truncated-output hotfix to measure production impact before rollback (INC-2026-001)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T16:21:31+00:00",
+      "reason": "rollback: CP5 incident simulation: rollback after v3 production eval confirmed truncated invalid JSON and zero score (INC-2026-001)"
     }
   ]
 }
